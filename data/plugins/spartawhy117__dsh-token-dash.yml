@@ -2,6 +2,6 @@ url: https://github.com/spartawhy117/dsh-token-dash
 name: spartawhy117/dsh-token-dash
 category: usage
 description:
-  en: 'Token dashboard for DeepSeek Harness: per-provider monthly budgets, subscription quotas (GLM / Kimi Coding), account balances, and time-range cost and real-Token breakdowns — plus local JSON export and import for backup.'
-  zh: 'DSH Token 看板：按供应商的月度预算、订阅配额（GLM / Kimi Coding）、账户余额，支持当天 / 7 天 / 30 天 / 全部范围查看费用与真实 Tokens，并可本地导出 / 导入备份。'
+  en: 'Token and cost dashboard for DSH: 9 providers out of the box, with budgets, subscription quotas, balances and usage trends across the Pill, panel, dashboard and sidebar block, all refreshed on one interval. GLM, Kimi Coding, OpenCode Go, Command Code and MiniMax can each show multiple subscription accounts from separate active DSH routes; third-party API pricing and local JSON backup included.'
+  zh: 'DSH Token 与费用看板：9 家供应商开箱即用，预算、订阅配额、余额与用量趋势在 Pill、浮层、看板与侧栏订阅块同步呈现，按同一间隔刷新；GLM、Kimi Coding、OpenCode Go、Command Code、MiniMax 可各配置多个 DSH 活跃路由，分别显示多个订阅账号；支持第三方 API 计价与本地 JSON 备份。'
 icon: https://raw.githubusercontent.com/spartawhy117/dsh-token-dash/main/docs/pic/icon.png
